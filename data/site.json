@@ -1,0 +1,25 @@
+{
+  "program": {
+    "name": "ATLAS AI Lab",
+    "institution": "Baylor College of Medicine",
+    "coDirectors": ["Ravi Kiran Ghanta, MD, FACS", "Abbas Rana, MD, FACS"],
+    "tagline": "Advancing AI. Improving healthcare."
+  },
+  "people": [
+    {"name":"Ravi Kiran Ghanta, MD, FACS","title":"Professor and Associate Chief","role":"Co-Director"},
+    {"name":"Abbas Rana, MD, FACS","title":"Professor of Surgery","role":"Co-Director"},
+    {"name":"Subhasis Chatterjee, MD, FACS","title":"Associate Professor of Surgery","role":"Team Member"},
+    {"name":"Muhammad Aurangzeb Ahmad, PhD","title":"Assistant Professor of Surgery","role":"Team Member"},
+    {"name":"Md Saifur Rahman, PhD","title":"Assistant Professor of Surgery","role":"Team Member"},
+    {"name":"Amol S. Joshi","title":"Postdoctoral Associate","role":"Team Member and Tutorial Presenter"},
+    {"name":"Mark Flage","title":"Research Postdoctoral Fellow - MD","role":"Team Member and Tutorial Presenter"},
+    {"name":"Ishan Khurjekar","title":"Research Associate","role":"Team Member and Tutorial Presenter"}
+  ],
+  "tutorial": {
+    "name":"Agentic AI in Healthcare",
+    "presentations":[
+      {"conference":"IEEE BigData 2026","subtitle":"Design, Deployment, and Risk","date":"2026-12-14","location":"Phoenix, Arizona","presenters":["Muhammad Aurangzeb Ahmad","Amol S. Joshi","Mark Flage","Ishan Khurjekar","Ravi Ghanta"],"materials":"not-released"},
+      {"conference":"AAAI-27","subtitle":"Design, Deployment, and Failure","date":"2027-02-16","location":"Montréal, Canada","presenters":["Muhammad Aurangzeb Ahmad","Amol S. Joshi","Mark Flage","Ishan Khurjekar","Ravi Ghanta"],"materials":"not-released"}
+    ]
+  }
+}
