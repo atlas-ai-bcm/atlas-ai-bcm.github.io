@@ -2,16 +2,6 @@
 
 Static research-lab website for GitHub Pages. It uses semantic HTML, one shared stylesheet, and a small amount of dependency-free JavaScript.
 
-## Preview locally
-
-From the repository root:
-
-```bash
-python3 -m http.server 8000
-```
-
-Open the port shown by the command. If port 8000 is already occupied, use `python3 -m http.server 8765` and open `http://localhost:8765/`. Do not preview by double-clicking HTML files because directory links rely on a web server.
-
 ## Edit content
 
 - Homepage: `index.html`
